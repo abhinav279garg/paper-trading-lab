@@ -13,8 +13,8 @@
    "start_bar": "2026-11-13 02:00:00",
    "units": {},
    "view": {
-    "bar": "2026-11-30 02:00:00",
-    "benchmark_value": 8.711275,
+    "bar": "2026-11-30 07:00:00",
+    "benchmark_value": 8.609792,
     "holding": {},
     "value": 9.784888
    }
@@ -32,11 +32,11 @@
    },
    "view": {
     "bar": "2026-11-29 00:00:00",
-    "benchmark_value": 8.352319,
+    "benchmark_value": 8.432316,
     "holding": {
      "BTC": 1.0
     },
-    "value": 8.685132
+    "value": 8.768317
    }
   },
   "cash_secured_put": {
@@ -111,7 +111,7 @@
    "units": {},
    "view": {
     "bar": "2026-11-29 00:00:00",
-    "benchmark_value": 8.259591,
+    "benchmark_value": 8.290815,
     "holding": {},
     "value": 10.0
    }
