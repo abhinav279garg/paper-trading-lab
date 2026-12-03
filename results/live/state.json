@@ -7,14 +7,20 @@
    "benchmark_start": 63468.699,
    "cash": 10.071659572996404,
    "fills": 19,
-   "last_target_bar": "2026-11-30 23:00:00",
-   "order_seq": 22,
-   "pending": null,
+   "last_target_bar": "2026-12-03 10:00:00",
+   "order_seq": 23,
+   "pending": {
+    "instruction": {
+     "BTC": 1.0
+    },
+    "order_id": "btc_intraday-00023",
+    "recorded_at": "2026-12-03 11:21:25.759340"
+   },
    "start_bar": "2026-11-13 02:00:00",
    "units": {},
    "view": {
-    "bar": "2026-12-02 20:00:00",
-    "benchmark_value": 8.660089,
+    "bar": "2026-12-03 10:00:00",
+    "benchmark_value": 7.685407,
     "holding": {},
     "value": 10.07166
    }
