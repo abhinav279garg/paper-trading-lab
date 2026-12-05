@@ -5,28 +5,18 @@
  "strategies": {
   "btc_intraday": {
    "benchmark_start": 63468.699,
-   "cash": 0.0,
-   "fills": 22,
+   "cash": 9.84983465049763,
+   "fills": 23,
    "last_target_bar": "2026-12-05 06:00:00",
    "order_seq": 26,
-   "pending": {
-    "instruction": {
-     "BTC": 0.0
-    },
-    "order_id": "btc_intraday-00026",
-    "recorded_at": "2026-12-05 07:29:21.263351"
-   },
+   "pending": null,
    "start_bar": "2026-11-13 02:00:00",
-   "units": {
-    "BTC": 0.0002379792410742366
-   },
+   "units": {},
    "view": {
-    "bar": "2026-12-05 06:00:00",
-    "benchmark_value": 6.546416,
-    "holding": {
-     "BTC": 1.0
-    },
-    "value": 9.887859
+    "bar": "2026-12-05 07:00:00",
+    "benchmark_value": 6.540864,
+    "holding": {},
+    "value": 9.849835
    }
   },
   "btc_trend": {
@@ -42,11 +32,11 @@
    },
    "view": {
     "bar": "2026-12-04 00:00:00",
-    "benchmark_value": 7.279193,
+    "benchmark_value": 6.43914,
     "holding": {
      "BTC": 1.0
     },
-    "value": 7.569246
+    "value": 6.695719
    }
   },
   "cash_secured_put": {
@@ -121,7 +111,7 @@
    "units": {},
    "view": {
     "bar": "2026-12-04 00:00:00",
-    "benchmark_value": 7.932062,
+    "benchmark_value": 7.143561,
     "holding": {},
     "value": 10.0
    }
@@ -143,11 +133,11 @@
     "bar": "2026-12-04 00:00:00",
     "benchmark_value": 9.867322,
     "holding": {
-     "BZ": -0.3333,
-     "ES": 0.3333,
-     "GC": -0.3333
+     "BZ": -0.3331,
+     "ES": 0.3326,
+     "GC": -0.3292
     },
-    "value": 9.650244
+    "value": 9.67664
    }
   },
   "spy_hold": {
