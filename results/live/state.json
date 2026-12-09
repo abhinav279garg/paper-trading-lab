@@ -13,8 +13,8 @@
    "start_bar": "2026-11-13 02:00:00",
    "units": {},
    "view": {
-    "bar": "2026-12-09 05:00:00",
-    "benchmark_value": 6.897014,
+    "bar": "2026-12-09 10:00:00",
+    "benchmark_value": 7.040481,
     "holding": {},
     "value": 9.849835
    }
@@ -30,7 +30,7 @@
    "units": {},
    "view": {
     "bar": "2026-12-08 00:00:00",
-    "benchmark_value": 6.766985,
+    "benchmark_value": 6.693045,
     "holding": {},
     "value": 7.015517
    }
@@ -107,7 +107,7 @@
    "units": {},
    "view": {
     "bar": "2026-12-08 00:00:00",
-    "benchmark_value": 7.347342,
+    "benchmark_value": 7.203874,
     "holding": {},
     "value": 10.0
    }
