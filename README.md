@@ -2,18 +2,18 @@
 
 **Simulated money only.** Ten rule-based strategies, each starting with an imaginary €10. No broker is connected and no real order is ever placed. This is an experiment, not investment advice.
 
-_Last updated: 2026-12-10 10:27 UTC. Updated automatically by GitHub Actions._
+_Last updated: 2026-12-10 14:48 UTC. Updated automatically by GitHub Actions._
 
 ## Live paper portfolio (record started 2026-11-13 03:54 UTC)
 
 **Strategies: €100.00 → €95.67 (-4.3%)**  
-**Just holding each benchmark: €100.00 → €90.06 (-9.9%)**
+**Just holding each benchmark: €100.00 → €90.13 (-9.9%)**
 
 | # | Strategy | €10 is now | Hold instead | Holding now | Waiting order | Fills |
 |---|---|---|---|---|---|---|
 | 1 | Bitcoin trend following (50/200-day) | €7.02 (-29.8%) | €7.12 BTC | cash |  | 2 |
 | 2 | Ether 20-day breakout | €10.00 (+0.0%) | €7.59 ETH | cash |  | 0 |
-| 3 | Bitcoin intraday mean reversion (hourly) | €9.85 (-1.5%) | €6.93 BTC | cash |  | 23 |
+| 3 | Bitcoin intraday mean reversion (hourly) | €9.85 (-1.5%) | €7.00 BTC | cash |  | 23 |
 | 4 | S&P 500 ETF buy and hold (benchmark) | €9.76 (-2.4%) | €9.77 SPY | SPY +100% |  | 1 |
 | 5 | ETF rotation, top 2 of 5, monthly | €9.84 (-1.6%) | €9.77 SPY | EFA +50%, SPY +50% |  | 2 |
 | 6 | Stock momentum, top 3 of 12, monthly | €9.53 (-4.7%) | €9.77 SPY | BRK +33%, JNJ +33%, WMT +33% |  | 2 |
@@ -69,7 +69,7 @@ This is history, not evidence that the rules will work. Fees are included. "Hold
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | Bitcoin trend following (50/200-day) | 2018-01-01 → 2026-12-09 | +162.0% | +11.4% | -64.0% | 0.47 | +307.1% BTC | -80.4% | 0.57 | 19 | €1.43 |
 | 2 | Ether 20-day breakout | 2018-01-01 → 2026-12-09 | +2865.7% | +46.1% | -51.5% | 0.99 | +115.5% ETH | -93.5% | 0.52 | 127 | €62.24 |
-| 3 | Bitcoin intraday mean reversion (hourly) | 2024-11-13 → 2026-12-10 | -90.5% | -67.9% | -91.1% | -4.47 | -47.1% BTC | -64.5% | -0.43 | 740 | €9.70 |
+| 3 | Bitcoin intraday mean reversion (hourly) | 2024-11-13 → 2026-12-10 | -90.5% | -67.9% | -91.1% | -4.47 | -46.5% BTC | -64.5% | -0.42 | 740 | €9.70 |
 | 4 | S&P 500 ETF buy and hold (benchmark) | 2018-01-02 → 2026-12-09 | +240.4% | +14.7% | -33.1% | 0.78 | +240.4% SPY | -33.1% | 0.78 | 0 | €0.00 |
 | 5 | ETF rotation, top 2 of 5, monthly | 2018-01-02 → 2026-12-09 | +66.7% | +5.9% | -34.0% | 0.40 | +240.4% SPY | -33.1% | 0.78 | 230 | €0.49 |
 | 6 | Stock momentum, top 3 of 12, monthly | 2018-01-02 → 2026-12-09 | +468.6% | +21.5% | -29.9% | 0.91 | +240.4% SPY | -33.1% | 0.78 | 403 | €2.13 |
