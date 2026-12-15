@@ -57,3 +57,6 @@ btc_intraday-00029,2026-12-11 20:43:25.800441,btc_intraday,2026-12-11 17:00:00,"
 btc_intraday-00030,2026-12-14 07:42:37.368818,btc_intraday,2026-12-14 01:00:00,"{""BTC"": 1.0}",,a1ef7b38b459,0602c71aef8acd8c1dfa81a5aa5460ee25161b4d
 btc_intraday-00031,2026-12-14 14:48:42.497232,btc_intraday,2026-12-14 13:00:00,"{""BTC"": 0.0}",,a1ef7b38b459,e44b6ca0fc4411085cfa9c6f829ccea4f7e48c52
 btc_intraday-00032,2026-12-15 04:56:58.611792,btc_intraday,2026-12-14 22:00:00,"{""BTC"": 1.0}",,a1ef7b38b459,61a80e489b4de8eeb97332153c12078ec15f1f78
+btc_intraday-00033,2026-12-15 16:02:54.054998,btc_intraday,2026-12-15 10:00:00,"{""BTC"": 0.0}",,a1ef7b38b459,a24bcbcf978d878018a2a63dae99b36d21b831d9
+covered_call-00002,2026-12-15 16:02:54.054998,covered_call,2026-12-14 00:00:00,"{""action"": ""settle and sell next 21-day call, 2% out of the money""}",,a1ef7b38b459,a24bcbcf978d878018a2a63dae99b36d21b831d9
+cash_secured_put-00002,2026-12-15 16:02:54.054998,cash_secured_put,2026-12-14 00:00:00,"{""action"": ""settle and sell next 21-day put, 2% out of the money""}",,a1ef7b38b459,a24bcbcf978d878018a2a63dae99b36d21b831d9
