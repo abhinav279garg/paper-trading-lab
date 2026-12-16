@@ -2,18 +2,18 @@
 
 **Simulated money only.** Ten rule-based strategies, each starting with an imaginary €10. No broker is connected and no real order is ever placed. This is an experiment, not investment advice.
 
-_Last updated: 2026-12-16 11:54 UTC. Updated automatically by GitHub Actions._
+_Last updated: 2026-12-16 12:16 UTC. Updated automatically by GitHub Actions._
 
 ## Live paper portfolio (record started 2026-11-13 03:54 UTC)
 
-**Strategies: €100.00 → €94.04 (-6.0%)**  
-**Just holding each benchmark: €100.00 → €86.00 (-14.0%)**
+**Strategies: €100.00 → €94.01 (-6.0%)**  
+**Just holding each benchmark: €100.00 → €86.04 (-14.0%)**
 
 | # | Strategy | €10 is now | Hold instead | Holding now | Waiting order | Fills |
 |---|---|---|---|---|---|---|
 | 1 | Bitcoin trend following (50/200-day) | €7.02 (-29.8%) | €6.32 BTC | cash |  | 2 |
 | 2 | Ether 20-day breakout | €10.00 (+0.0%) | €7.02 ETH | cash |  | 0 |
-| 3 | Bitcoin intraday mean reversion (hourly) | €9.52 (-4.8%) | €6.43 BTC | cash | yes | 29 |
+| 3 | Bitcoin intraday mean reversion (hourly) | €9.50 (-5.0%) | €6.47 BTC | BTC +100% |  | 30 |
 | 4 | S&P 500 ETF buy and hold (benchmark) | €9.45 (-5.5%) | €9.46 SPY | SPY +100% |  | 1 |
 | 5 | ETF rotation, top 2 of 5, monthly | €9.47 (-5.3%) | €9.46 SPY | EFA +50%, SPY +50% |  | 2 |
 | 6 | Stock momentum, top 3 of 12, monthly | €9.29 (-7.1%) | €9.46 SPY | BRK +33%, JNJ +33%, WMT +33% |  | 2 |
@@ -26,18 +26,11 @@ Risk-adjusted comparison (Sharpe, worst drop) appears once 30 daily values are r
 
 Each strategy started in cash. "Hold instead" is €10 put into that strategy's benchmark at the same moment. Judge a strategy by its number of fills and its result against that benchmark, not by elapsed time alone: a monthly rule produces about 12 decisions a year.
 
-### Orders waiting to be filled
-
-Recorded now, filled at the close of the next finished price bar.
-
-| Order | Recorded (UTC) | Instruction |
-|---|---|---|
-| btc_intraday-00034 | 2026-12-16 11:54 | BTC +100% |
-
 ### Latest fills
 
 | Order | Bar closed (UTC) | Action | Asset | Price | Value | Fee |
 |---|---|---|---|---|---|---|
+| btc_intraday-00034 | 2026-12-16 12:00 | BUY | BTC | 41,039.5390 | €9.50 | €0.0285 |
 | cash_secured_put-00002 | 2026-12-15 21:30 | SELL | SPY put 632.67 | 11.7089 | €0.18 | €0.0095 |
 | cash_secured_put-00002 | 2026-12-15 21:30 | EXPIRE | SPY put 669.02 | 23.4368 | €0.35 | €0.0000 |
 | covered_call-00002 | 2026-12-15 21:30 | SELL | SPY call 658.50 | 9.5364 | €0.14 | €0.0074 |
@@ -57,7 +50,6 @@ Recorded now, filled at the close of the next finished price bar.
 | futures_trend-00011 | 2026-12-04 21:30 | BUY | BZ | 84.5641 | €0.10 | €0.0001 |
 | futures_trend-00011 | 2026-12-04 21:30 | BUY | GC | 3,532.8444 | €0.10 | €0.0001 |
 | futures_trend-00011 | 2026-12-04 21:30 | SELL | ES | 6,751.3017 | €0.00 | €0.0000 |
-| btc_intraday-00025 | 2026-12-05 00:00 | BUY | BTC | 42,030.9490 | €10.00 | €0.0300 |
 
 ## How the live record is kept honest
 
@@ -77,7 +69,7 @@ This is history, not evidence that the rules will work. Fees are included. "Hold
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | Bitcoin trend following (50/200-day) | 2018-01-01 → 2026-12-15 | +162.0% | +11.4% | -64.0% | 0.47 | +261.5% BTC | -80.4% | 0.55 | 19 | €1.43 |
 | 2 | Ether 20-day breakout | 2018-01-01 → 2026-12-15 | +2865.7% | +46.0% | -51.5% | 0.99 | +99.3% ETH | -93.5% | 0.51 | 127 | €62.24 |
-| 3 | Bitcoin intraday mean reversion (hourly) | 2024-11-13 → 2026-12-16 | -90.8% | -68.2% | -91.2% | -4.49 | -50.9% BTC | -64.5% | -0.50 | 747 | €9.72 |
+| 3 | Bitcoin intraday mean reversion (hourly) | 2024-11-13 → 2026-12-16 | -90.8% | -68.1% | -91.2% | -4.47 | -50.6% BTC | -64.5% | -0.50 | 747 | €9.72 |
 | 4 | S&P 500 ETF buy and hold (benchmark) | 2018-01-02 → 2026-12-15 | +229.5% | +14.2% | -33.1% | 0.76 | +229.5% SPY | -33.1% | 0.76 | 0 | €0.00 |
 | 5 | ETF rotation, top 2 of 5, monthly | 2018-01-02 → 2026-12-15 | +60.5% | +5.4% | -34.0% | 0.38 | +229.5% SPY | -33.1% | 0.76 | 230 | €0.49 |
 | 6 | Stock momentum, top 3 of 12, monthly | 2018-01-02 → 2026-12-15 | +454.7% | +21.1% | -29.9% | 0.90 | +229.5% SPY | -33.1% | 0.76 | 403 | €2.13 |
