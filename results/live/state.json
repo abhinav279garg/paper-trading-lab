@@ -39,8 +39,8 @@
    "start_bar": "2026-11-12 00:00:00",
    "units": {},
    "view": {
-    "bar": "2026-12-15 00:00:00",
-    "benchmark_value": 6.320951,
+    "bar": "2026-12-16 00:00:00",
+    "benchmark_value": 6.313355,
     "holding": {},
     "value": 7.015517
    }
@@ -49,8 +49,8 @@
    "benchmark_start": 682.3851755714182,
    "cash": 9.960890440399977,
    "fills": 2,
-   "last_bar": "2026-12-15 00:00:00",
-   "left": 20,
+   "last_bar": "2026-12-16 00:00:00",
+   "left": 19,
    "n": 0.015458045664174195,
    "order_seq": 2,
    "pending": null,
@@ -59,18 +59,18 @@
    "strike": 632.6734120187655,
    "units": {},
    "view": {
-    "bar": "2026-12-15 00:00:00",
-    "benchmark_value": 9.460714,
-    "holding": "cash + short put, strike 632.67, 20 trading days left",
-    "value": 9.770368
+    "bar": "2026-12-16 00:00:00",
+    "benchmark_value": 9.481501,
+    "holding": "cash + short put, strike 632.67, 19 trading days left",
+    "value": 9.792836
    }
   },
   "covered_call": {
    "benchmark_start": 682.3851755714182,
    "cash": 0.14105301656738264,
    "fills": 2,
-   "last_bar": "2026-12-15 00:00:00",
-   "left": 20,
+   "last_bar": "2026-12-16 00:00:00",
+   "left": 19,
    "n": 0.01479108938723847,
    "order_seq": 2,
    "pending": null,
@@ -79,10 +79,10 @@
    "strike": 658.49681659096,
    "units": {},
    "view": {
-    "bar": "2026-12-15 00:00:00",
-    "benchmark_value": 9.460714,
-    "holding": "shares + short call, strike 658.50, 20 trading days left",
-    "value": 9.541483
+    "bar": "2026-12-16 00:00:00",
+    "benchmark_value": 9.481501,
+    "holding": "shares + short call, strike 658.50, 19 trading days left",
+    "value": 9.566327
    }
   },
   "etf_rotation": {
@@ -98,13 +98,13 @@
     "SPY": 0.0073107692488967755
    },
    "view": {
-    "bar": "2026-12-15 00:00:00",
-    "benchmark_value": 9.460714,
+    "bar": "2026-12-16 00:00:00",
+    "benchmark_value": 9.481501,
     "holding": {
-     "EFA": 0.5018,
-     "SPY": 0.4982
+     "EFA": 0.4992,
+     "SPY": 0.5008
     },
-    "value": 9.473725
+    "value": 9.445306
    }
   },
   "eth_breakout": {
@@ -116,8 +116,8 @@
    "start_bar": "2026-11-12 00:00:00",
    "units": {},
    "view": {
-    "bar": "2026-12-15 00:00:00",
-    "benchmark_value": 7.023813,
+    "bar": "2026-12-16 00:00:00",
+    "benchmark_value": 7.03455,
     "holding": {},
     "value": 10.0
    }
@@ -136,14 +136,14 @@
     "GC": -0.0009248489163198323
    },
    "view": {
-    "bar": "2026-12-15 00:00:00",
-    "benchmark_value": 9.460714,
+    "bar": "2026-12-16 00:00:00",
+    "benchmark_value": 9.481501,
     "holding": {
-     "BZ": -0.2977,
-     "ES": -0.3087,
-     "GC": -0.3198
+     "BZ": -0.3098,
+     "ES": -0.3197,
+     "GC": -0.32
     },
-    "value": 10.061961
+    "value": 9.941995
    }
   },
   "spy_hold": {
@@ -158,12 +158,12 @@
     "SPY": 0.01463361591680586
    },
    "view": {
-    "bar": "2026-12-15 00:00:00",
-    "benchmark_value": 9.460714,
+    "bar": "2026-12-16 00:00:00",
+    "benchmark_value": 9.481501,
     "holding": {
      "SPY": 1.0
     },
-    "value": 9.447245
+    "value": 9.468002
    }
   },
   "spy_rsi2": {
@@ -178,12 +178,12 @@
     "SPY": 0.01536445179291841
    },
    "view": {
-    "bar": "2026-12-15 00:00:00",
-    "benchmark_value": 9.460714,
+    "bar": "2026-12-16 00:00:00",
+    "benchmark_value": 9.481501,
     "holding": {
      "SPY": 1.0
     },
-    "value": 9.919061
+    "value": 9.940856
    }
   },
   "stock_momentum": {
@@ -200,14 +200,14 @@
     "WMT": 0.027382454133768615
    },
    "view": {
-    "bar": "2026-12-15 00:00:00",
-    "benchmark_value": 9.460714,
+    "bar": "2026-12-16 00:00:00",
+    "benchmark_value": 9.481501,
     "holding": {
-     "BRK": 0.3345,
-     "JNJ": 0.3334,
-     "WMT": 0.3322
+     "BRK": 0.3389,
+     "JNJ": 0.3313,
+     "WMT": 0.3298
     },
-    "value": 9.288657
+    "value": 9.216652
    }
   }
  }
