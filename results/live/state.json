@@ -7,14 +7,20 @@
    "benchmark_start": 63468.699,
    "cash": 9.658776298222243,
    "fills": 31,
-   "last_target_bar": "2026-12-16 21:00:00",
-   "order_seq": 35,
-   "pending": null,
+   "last_target_bar": "2026-12-18 02:00:00",
+   "order_seq": 36,
+   "pending": {
+    "instruction": {
+     "BTC": 1.0
+    },
+    "order_id": "btc_intraday-00036",
+    "recorded_at": "2026-12-18 05:49:44.653389"
+   },
    "start_bar": "2026-11-13 02:00:00",
    "units": {},
    "view": {
-    "bar": "2026-12-18 00:00:00",
-    "benchmark_value": 6.633071,
+    "bar": "2026-12-18 04:00:00",
+    "benchmark_value": 6.54742,
     "holding": {},
     "value": 9.658776
    }
@@ -39,8 +45,8 @@
    "benchmark_start": 682.3851755714182,
    "cash": 9.960890440399977,
    "fills": 2,
-   "last_bar": "2026-12-16 00:00:00",
-   "left": 19,
+   "last_bar": "2026-12-17 00:00:00",
+   "left": 18,
    "n": 0.015458045664174195,
    "order_seq": 2,
    "pending": null,
@@ -49,18 +55,18 @@
    "strike": 632.6734120187655,
    "units": {},
    "view": {
-    "bar": "2026-12-16 00:00:00",
-    "benchmark_value": 9.481501,
-    "holding": "cash + short put, strike 632.67, 19 trading days left",
-    "value": 9.792836
+    "bar": "2026-12-17 00:00:00",
+    "benchmark_value": 9.875299,
+    "holding": "cash + short put, strike 632.67, 18 trading days left",
+    "value": 9.924198
    }
   },
   "covered_call": {
    "benchmark_start": 682.3851755714182,
    "cash": 0.14105301656738264,
    "fills": 2,
-   "last_bar": "2026-12-16 00:00:00",
-   "left": 19,
+   "last_bar": "2026-12-17 00:00:00",
+   "left": 18,
    "n": 0.01479108938723847,
    "order_seq": 2,
    "pending": null,
@@ -69,10 +75,10 @@
    "strike": 658.49681659096,
    "units": {},
    "view": {
-    "bar": "2026-12-16 00:00:00",
-    "benchmark_value": 9.481501,
-    "holding": "shares + short call, strike 658.50, 19 trading days left",
-    "value": 9.566327
+    "bar": "2026-12-17 00:00:00",
+    "benchmark_value": 9.875299,
+    "holding": "shares + short call, strike 658.50, 18 trading days left",
+    "value": 9.786114
    }
   },
   "etf_rotation": {
@@ -88,13 +94,13 @@
     "SPY": 0.0073107692488967755
    },
    "view": {
-    "bar": "2026-12-16 00:00:00",
-    "benchmark_value": 9.481501,
+    "bar": "2026-12-17 00:00:00",
+    "benchmark_value": 9.875299,
     "holding": {
-     "EFA": 0.4992,
-     "SPY": 0.5008
+     "EFA": 0.4954,
+     "SPY": 0.5046
     },
-    "value": 9.445306
+    "value": 9.763586
    }
   },
   "eth_breakout": {
@@ -135,13 +141,13 @@
    },
    "view": {
     "bar": "2026-12-17 00:00:00",
-    "benchmark_value": 9.481501,
+    "benchmark_value": 9.875299,
     "holding": {
-     "BZ": -0.3255,
-     "ES": -0.3373,
-     "GC": -0.3321
+     "BZ": -0.3375,
+     "ES": -0.3386,
+     "GC": -0.336
     },
-    "value": 9.715599
+    "value": 9.632514
    }
   },
   "spy_hold": {
@@ -156,32 +162,38 @@
     "SPY": 0.01463361591680586
    },
    "view": {
-    "bar": "2026-12-16 00:00:00",
-    "benchmark_value": 9.481501,
+    "bar": "2026-12-17 00:00:00",
+    "benchmark_value": 9.875299,
     "holding": {
      "SPY": 1.0
     },
-    "value": 9.468002
+    "value": 9.861239
    }
   },
   "spy_rsi2": {
    "benchmark_start": 682.3851755714182,
    "cash": 0.0,
    "fills": 3,
-   "last_target_bar": "2026-12-10 00:00:00",
-   "order_seq": 4,
-   "pending": null,
+   "last_target_bar": "2026-12-17 00:00:00",
+   "order_seq": 5,
+   "pending": {
+    "instruction": {
+     "SPY": 0.0
+    },
+    "order_id": "spy_rsi2-00005",
+    "recorded_at": "2026-12-18 05:49:44.653389"
+   },
    "start_bar": "2026-11-12 00:00:00",
    "units": {
     "SPY": 0.01536445179291841
    },
    "view": {
-    "bar": "2026-12-16 00:00:00",
-    "benchmark_value": 9.481501,
+    "bar": "2026-12-17 00:00:00",
+    "benchmark_value": 9.875299,
     "holding": {
      "SPY": 1.0
     },
-    "value": 9.940856
+    "value": 10.353732
    }
   },
   "stock_momentum": {
@@ -199,7 +211,7 @@
    },
    "view": {
     "bar": "2026-12-16 00:00:00",
-    "benchmark_value": 9.481501,
+    "benchmark_value": 9.875299,
     "holding": {
      "BRK": 0.3389,
      "JNJ": 0.3313,
