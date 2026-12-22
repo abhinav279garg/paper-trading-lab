@@ -2,42 +2,37 @@
 
 **Simulated money only.** Ten rule-based strategies, each starting with an imaginary €10. No broker is connected and no real order is ever placed. This is an experiment, not investment advice.
 
-_Last updated: 2026-12-21 22:30 UTC. Updated automatically by GitHub Actions._
+_Last updated: 2026-12-22 03:21 UTC. Updated automatically by GitHub Actions._
 
 ## Live paper portfolio (record started 2026-11-13 03:54 UTC)
 
-**Strategies: €100.00 → €95.31 (-4.7%)**  
-**Just holding each benchmark: €100.00 → €90.75 (-9.3%)**
+**Strategies: €100.00 → €95.64 (-4.4%)**  
+**Just holding each benchmark: €100.00 → €91.28 (-8.7%)**
 
 | # | Strategy | €10 is now | Hold instead | Holding now | Waiting order | Fills |
 |---|---|---|---|---|---|---|
-| 1 | Bitcoin trend following (50/200-day) | €7.02 (-29.8%) | €6.69 BTC | cash |  | 2 |
-| 2 | Ether 20-day breakout | €10.00 (+0.0%) | €7.91 ETH | cash |  | 0 |
-| 3 | Bitcoin intraday mean reversion (hourly) | €9.34 (-6.6%) | €6.61 BTC | cash |  | 37 |
-| 4 | S&P 500 ETF buy and hold (benchmark) | €9.92 (-0.8%) | €9.93 SPY | SPY +100% |  | 1 |
-| 5 | ETF rotation, top 2 of 5, monthly | €9.78 (-2.2%) | €9.93 SPY | EFA +49%, SPY +51% |  | 2 |
-| 6 | Stock momentum, top 3 of 12, monthly | €9.41 (-5.9%) | €9.93 SPY | BRK +34%, JNJ +33%, WMT +33% |  | 2 |
-| 7 | Short-term mean reversion on S&P 500 ETF | €10.40 (+4.0%) | €9.93 SPY | cash |  | 4 |
-| 8 | Futures trend, S&P / gold / oil, long-short | €9.67 (-3.3%) | €9.93 SPY | BZ -33%, ES -33%, GC -33% | yes | 14 |
-| 9 | Covered call on S&P 500 ETF (model-priced) | €9.83 (-1.7%) | €9.93 SPY | shares + short call, strike 658.50, 17 trading days left |  | 2 |
-| 10 | Cash-secured put on S&P 500 ETF (model-priced) | €9.95 (-0.5%) | €9.93 SPY | cash + short put, strike 632.67, 17 trading days left |  | 2 |
+| 1 | Bitcoin trend following (50/200-day) | €7.02 (-29.8%) | €6.58 BTC | cash |  | 2 |
+| 2 | Ether 20-day breakout | €10.00 (+0.0%) | €7.75 ETH | cash |  | 0 |
+| 3 | Bitcoin intraday mean reversion (hourly) | €9.34 (-6.6%) | €6.70 BTC | cash |  | 37 |
+| 4 | S&P 500 ETF buy and hold (benchmark) | €10.02 (+0.2%) | €10.04 SPY | SPY +100% |  | 1 |
+| 5 | ETF rotation, top 2 of 5, monthly | €9.90 (-1.0%) | €10.04 SPY | EFA +49%, SPY +51% |  | 2 |
+| 6 | Stock momentum, top 3 of 12, monthly | €9.46 (-5.4%) | €10.04 SPY | BRK +34%, JNJ +33%, WMT +33% |  | 2 |
+| 7 | Short-term mean reversion on S&P 500 ETF | €10.40 (+4.0%) | €10.04 SPY | cash |  | 4 |
+| 8 | Futures trend, S&P / gold / oil, long-short | €9.69 (-3.1%) | €10.04 SPY | ES +33%, GC -33%, BZ -33% |  | 15 |
+| 9 | Covered call on S&P 500 ETF (model-priced) | €9.85 (-1.5%) | €10.04 SPY | shares + short call, strike 658.50, 16 trading days left |  | 2 |
+| 10 | Cash-secured put on S&P 500 ETF (model-priced) | €9.95 (-0.5%) | €10.04 SPY | cash + short put, strike 632.67, 16 trading days left |  | 2 |
 
-Risk-adjusted comparison (Sharpe, worst drop) appears once 30 daily values are recorded (25 so far).
+Risk-adjusted comparison (Sharpe, worst drop) appears once 30 daily values are recorded (26 so far).
 
 Each strategy started in cash. "Hold instead" is €10 put into that strategy's benchmark at the same moment. Judge a strategy by its number of fills and its result against that benchmark, not by elapsed time alone: a monthly rule produces about 12 decisions a year.
-
-### Orders waiting to be filled
-
-Recorded now, filled at the close of the next finished price bar.
-
-| Order | Recorded (UTC) | Instruction |
-|---|---|---|
-| futures_trend-00015 | 2026-12-21 01:18 | BZ -33%, ES +33%, GC -33% |
 
 ### Latest fills
 
 | Order | Bar closed (UTC) | Action | Asset | Price | Value | Fee |
 |---|---|---|---|---|---|---|
+| futures_trend-00015 | 2026-12-21 21:30 | BUY | BZ | 82.8512 | €0.01 | €0.0000 |
+| futures_trend-00015 | 2026-12-21 21:30 | SELL | GC | 3,401.6816 | €0.06 | €0.0000 |
+| futures_trend-00015 | 2026-12-21 21:30 | BUY | ES | 6,950.9204 | €6.48 | €0.0032 |
 | btc_intraday-00041 | 2026-12-21 15:00 | SELL | BTC | 41,996.1990 | €9.37 | €0.0281 |
 | futures_trend-00014 | 2026-12-20 21:30 | BUY | BZ | 82.5671 | €0.03 | €0.0000 |
 | futures_trend-00014 | 2026-12-20 21:30 | BUY | GC | 3,461.0878 | €0.05 | €0.0000 |
@@ -55,9 +50,6 @@ Recorded now, filled at the close of the next finished price bar.
 | btc_intraday-00034 | 2026-12-16 12:00 | BUY | BTC | 41,039.5390 | €9.50 | €0.0285 |
 | cash_secured_put-00002 | 2026-12-15 21:30 | SELL | SPY put 632.67 | 11.7089 | €0.18 | €0.0095 |
 | cash_secured_put-00002 | 2026-12-15 21:30 | EXPIRE | SPY put 669.02 | 23.4368 | €0.35 | €0.0000 |
-| covered_call-00002 | 2026-12-15 21:30 | SELL | SPY call 658.50 | 9.5364 | €0.14 | €0.0074 |
-| covered_call-00002 | 2026-12-15 21:30 | EXPIRE | SPY call 696.33 | 0.0000 | €0.00 | €0.0000 |
-| btc_intraday-00033 | 2026-12-15 17:00 | SELL | BTC | 41,778.7700 | €9.55 | €0.0287 |
 
 ## How the live record is kept honest
 
@@ -75,16 +67,16 @@ This is history, not evidence that the rules will work. Fees are included. "Hold
 
 | # | Strategy | Period | Total | Per year | Worst drop | Sharpe | Hold: total | Hold: worst drop | Hold: Sharpe | Trades | Fees per €10 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Bitcoin trend following (50/200-day) | 2018-01-01 → 2026-12-20 | +162.0% | +11.3% | -64.0% | 0.47 | +282.4% BTC | -80.4% | 0.56 | 19 | €1.43 |
-| 2 | Ether 20-day breakout | 2018-01-01 → 2026-12-20 | +2865.7% | +45.9% | -51.5% | 0.99 | +124.6% ETH | -93.5% | 0.53 | 127 | €62.24 |
-| 3 | Bitcoin intraday mean reversion (hourly) | 2024-11-13 → 2026-12-21 | -91.1% | -68.4% | -91.2% | -4.49 | -49.5% BTC | -64.5% | -0.47 | 754 | €9.74 |
-| 4 | S&P 500 ETF buy and hold (benchmark) | 2018-01-02 → 2026-12-18 | +247.1% | +14.9% | -33.1% | 0.79 | +247.1% SPY | -33.1% | 0.79 | 0 | €0.00 |
-| 5 | ETF rotation, top 2 of 5, monthly | 2018-01-02 → 2026-12-18 | +66.5% | +5.9% | -34.0% | 0.40 | +247.1% SPY | -33.1% | 0.79 | 230 | €0.49 |
-| 6 | Stock momentum, top 3 of 12, monthly | 2018-01-02 → 2026-12-18 | +462.0% | +21.3% | -29.9% | 0.90 | +247.1% SPY | -33.1% | 0.79 | 403 | €2.13 |
-| 7 | Short-term mean reversion on S&P 500 ETF | 2018-01-02 → 2026-12-18 | +21.5% | +2.2% | -12.2% | 0.36 | +247.1% SPY | -33.1% | 0.79 | 132 | €1.44 |
-| 8 | Futures trend, S&P / gold / oil, long-short | 2018-01-02 → 2026-12-21 | -37.9% | -5.2% | -47.2% | -0.21 | +247.1% SPY | -33.1% | 0.79 | 1087 | €1.05 |
-| 9 | Covered call on S&P 500 ETF (model-priced) | 2018-01-02 → 2026-12-18 | +202.0% | +13.1% | -28.8% | 0.83 | +247.1% SPY | -33.1% | 0.79 | 216 | €1.05 |
-| 10 | Cash-secured put on S&P 500 ETF (model-priced) | 2018-01-02 → 2026-12-18 | +118.6% | +9.1% | -24.2% | 0.74 | +247.1% SPY | -33.1% | 0.79 | 216 | €1.13 |
+| 1 | Bitcoin trend following (50/200-day) | 2018-01-01 → 2026-12-21 | +162.0% | +11.3% | -64.0% | 0.47 | +276.3% BTC | -80.4% | 0.55 | 19 | €1.43 |
+| 2 | Ether 20-day breakout | 2018-01-01 → 2026-12-21 | +2865.7% | +45.9% | -51.5% | 0.99 | +119.9% ETH | -93.5% | 0.52 | 127 | €62.24 |
+| 3 | Bitcoin intraday mean reversion (hourly) | 2024-11-13 → 2026-12-22 | -91.1% | -68.3% | -91.2% | -4.49 | -48.8% BTC | -64.5% | -0.45 | 754 | €9.74 |
+| 4 | S&P 500 ETF buy and hold (benchmark) | 2018-01-02 → 2026-12-21 | +250.6% | +15.0% | -33.1% | 0.80 | +250.6% SPY | -33.1% | 0.80 | 0 | €0.00 |
+| 5 | ETF rotation, top 2 of 5, monthly | 2018-01-02 → 2026-12-21 | +68.5% | +6.0% | -34.0% | 0.41 | +250.6% SPY | -33.1% | 0.80 | 230 | €0.49 |
+| 6 | Stock momentum, top 3 of 12, monthly | 2018-01-02 → 2026-12-21 | +465.2% | +21.3% | -29.9% | 0.90 | +250.6% SPY | -33.1% | 0.80 | 403 | €2.13 |
+| 7 | Short-term mean reversion on S&P 500 ETF | 2018-01-02 → 2026-12-21 | +21.5% | +2.2% | -12.2% | 0.36 | +250.6% SPY | -33.1% | 0.80 | 132 | €1.44 |
+| 8 | Futures trend, S&P / gold / oil, long-short | 2018-01-02 → 2026-12-21 | -37.9% | -5.2% | -47.2% | -0.21 | +250.6% SPY | -33.1% | 0.80 | 1086 | €1.05 |
+| 9 | Covered call on S&P 500 ETF (model-priced) | 2018-01-02 → 2026-12-21 | +203.0% | +13.2% | -28.8% | 0.83 | +250.6% SPY | -33.1% | 0.80 | 216 | €1.05 |
+| 10 | Cash-secured put on S&P 500 ETF (model-priced) | 2018-01-02 → 2026-12-21 | +118.8% | +9.1% | -24.2% | 0.74 | +250.6% SPY | -33.1% | 0.80 | 216 | €1.13 |
 
 ### All 9 daily strategies together, equal money in each
 
@@ -92,8 +84,8 @@ This is history, not evidence that the rules will work. Fees are included. "Hold
 |---|---|---|---|---|
 | The strategies | +20.8% | -34.4% | 26.1% | 0.85 |
 | The strategies without Ether breakout | +10.9% | -24.6% | 16.0% | 0.73 |
-| Each strategy's own benchmark, held | +14.2% | -41.2% | 26.4% | 0.64 |
-| Everything in the S&P 500 ETF | +14.9% | -33.1% | 20.2% | 0.79 |
+| Each strategy's own benchmark, held | +14.3% | -41.2% | 26.4% | 0.64 |
+| Everything in the S&P 500 ETF | +15.0% | -33.1% | 20.2% | 0.79 |
 
 The combined result leans almost entirely on one strategy. Without Ether breakout the rest did not beat simply holding the S&P 500 ETF on a risk-adjusted basis.
 
@@ -103,16 +95,16 @@ This is **not** an out-of-sample test: both halves were already known when the r
 
 | # | Strategy | Before 2022: strategy | hold | From 2022: strategy | hold | Beat hold in both? |
 |---|---|---|---|---|---|---|
-| 1 | Bitcoin trend following (50/200-day) | +153.8% | +258.0% | +0.3% | +3.7% | no |
-| 2 | Ether 20-day breakout | +1957.9% | +403.2% | +44.1% | -56.4% | yes |
+| 1 | Bitcoin trend following (50/200-day) | +153.8% | +258.0% | +0.3% | +2.1% | no |
+| 2 | Ether 20-day breakout | +1957.9% | +403.2% | +44.1% | -57.3% | yes |
 | 3 | Bitcoin intraday mean reversion (hourly) | n/a | n/a | n/a | n/a | history too short |
-| 4 | S&P 500 ETF buy and hold (benchmark) | +100.9% | +100.9% | +72.5% | +72.5% | is the benchmark |
-| 5 | ETF rotation, top 2 of 5, monthly | +14.0% | +100.9% | +47.7% | +72.5% | no |
-| 6 | Stock momentum, top 3 of 12, monthly | +156.4% | +100.9% | +118.5% | +72.5% | yes |
-| 7 | Short-term mean reversion on S&P 500 ETF | +10.9% | +100.9% | +9.6% | +72.5% | no |
-| 8 | Futures trend, S&P / gold / oil, long-short | -19.7% | +100.9% | -22.5% | +72.5% | no |
-| 9 | Covered call on S&P 500 ETF (model-priced) | +81.6% | +100.9% | +66.2% | +72.5% | no |
-| 10 | Cash-secured put on S&P 500 ETF (model-priced) | +47.9% | +100.9% | +47.8% | +72.5% | no |
+| 4 | S&P 500 ETF buy and hold (benchmark) | +100.9% | +100.9% | +74.3% | +74.3% | is the benchmark |
+| 5 | ETF rotation, top 2 of 5, monthly | +14.0% | +100.9% | +49.6% | +74.3% | no |
+| 6 | Stock momentum, top 3 of 12, monthly | +156.4% | +100.9% | +119.7% | +74.3% | yes |
+| 7 | Short-term mean reversion on S&P 500 ETF | +10.9% | +100.9% | +9.6% | +74.3% | no |
+| 8 | Futures trend, S&P / gold / oil, long-short | -19.7% | +100.9% | -22.5% | +74.3% | no |
+| 9 | Covered call on S&P 500 ETF (model-priced) | +81.6% | +100.9% | +66.8% | +74.3% | no |
+| 10 | Cash-secured put on S&P 500 ETF (model-priced) | +47.9% | +100.9% | +47.9% | +74.3% | no |
 
 ![Backtest charts](charts/backtest.png)
 
