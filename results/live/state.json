@@ -13,8 +13,8 @@
    "start_bar": "2026-11-13 02:00:00",
    "units": {},
    "view": {
-    "bar": "2026-12-25 05:00:00",
-    "benchmark_value": 7.315586,
+    "bar": "2026-12-26 01:00:00",
+    "benchmark_value": 7.364145,
     "holding": {},
     "value": 9.33903
    }
@@ -29,8 +29,8 @@
    "start_bar": "2026-11-12 00:00:00",
    "units": {},
    "view": {
-    "bar": "2026-12-24 00:00:00",
-    "benchmark_value": 6.870167,
+    "bar": "2026-12-25 00:00:00",
+    "benchmark_value": 7.134082,
     "holding": {},
     "value": 7.015517
    }
@@ -100,14 +100,20 @@
   "eth_breakout": {
    "benchmark_start": 1825.49,
    "cash": 10.0,
-   "last_target_bar": "2026-10-07 00:00:00",
-   "order_seq": 1,
-   "pending": null,
+   "last_target_bar": "2026-12-25 00:00:00",
+   "order_seq": 2,
+   "pending": {
+    "instruction": {
+     "ETH": 1.0
+    },
+    "order_id": "eth_breakout-00002",
+    "recorded_at": "2026-12-26 02:22:27.109518"
+   },
    "start_bar": "2026-11-12 00:00:00",
    "units": {},
    "view": {
-    "bar": "2026-12-24 00:00:00",
-    "benchmark_value": 7.918148,
+    "bar": "2026-12-25 00:00:00",
+    "benchmark_value": 8.047538,
     "holding": {},
     "value": 10.0
    }
