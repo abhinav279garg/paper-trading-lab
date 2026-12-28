@@ -15,12 +15,12 @@
     "BTC": 0.0002055268398158594
    },
    "view": {
-    "bar": "2026-12-28 05:00:00",
-    "benchmark_value": 7.137208,
+    "bar": "2026-12-28 06:00:00",
+    "benchmark_value": 7.125495,
     "holding": {
      "BTC": 1.0
     },
-    "value": 9.310146
+    "value": 9.294867
    }
   },
   "btc_trend": {
@@ -34,7 +34,7 @@
    "units": {},
    "view": {
     "bar": "2026-12-27 00:00:00",
-    "benchmark_value": 7.072228,
+    "benchmark_value": 7.076241,
     "holding": {},
     "value": 7.015517
    }
@@ -114,11 +114,11 @@
    },
    "view": {
     "bar": "2026-12-27 00:00:00",
-    "benchmark_value": 8.073449,
+    "benchmark_value": 8.077831,
     "holding": {
      "ETH": 1.0
     },
-    "value": 10.09579
+    "value": 10.101271
    }
   },
   "futures_trend": {
