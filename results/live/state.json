@@ -13,8 +13,8 @@
    "start_bar": "2026-11-13 02:00:00",
    "units": {},
    "view": {
-    "bar": "2026-12-28 22:00:00",
-    "benchmark_value": 7.187444,
+    "bar": "2026-12-29 03:00:00",
+    "benchmark_value": 7.252159,
     "holding": {},
     "value": 9.331755
    }
@@ -29,8 +29,8 @@
    "start_bar": "2026-11-12 00:00:00",
    "units": {},
    "view": {
-    "bar": "2026-12-27 00:00:00",
-    "benchmark_value": 7.076241,
+    "bar": "2026-12-28 00:00:00",
+    "benchmark_value": 6.881068,
     "holding": {},
     "value": 7.015517
    }
@@ -39,8 +39,8 @@
    "benchmark_start": 682.3851755714182,
    "cash": 9.960890440399977,
    "fills": 2,
-   "last_bar": "2026-12-24 00:00:00",
-   "left": 13,
+   "last_bar": "2026-12-28 00:00:00",
+   "left": 12,
    "n": 0.015458045664174195,
    "order_seq": 2,
    "pending": null,
@@ -49,18 +49,18 @@
    "strike": 632.6734120187655,
    "units": {},
    "view": {
-    "bar": "2026-12-24 00:00:00",
-    "benchmark_value": 10.162147,
-    "holding": "cash + short put, strike 632.67, 13 trading days left",
-    "value": 9.960408
+    "bar": "2026-12-28 00:00:00",
+    "benchmark_value": 10.116939,
+    "holding": "cash + short put, strike 632.67, 12 trading days left",
+    "value": 9.960151
    }
   },
   "covered_call": {
    "benchmark_start": 682.3851755714182,
    "cash": 0.14105301656738264,
    "fills": 2,
-   "last_bar": "2026-12-24 00:00:00",
-   "left": 13,
+   "last_bar": "2026-12-28 00:00:00",
+   "left": 12,
    "n": 0.01479108938723847,
    "order_seq": 2,
    "pending": null,
@@ -69,10 +69,10 @@
    "strike": 658.49681659096,
    "units": {},
    "view": {
-    "bar": "2026-12-24 00:00:00",
-    "benchmark_value": 10.162147,
-    "holding": "shares + short call, strike 658.50, 13 trading days left",
-    "value": 9.876042
+    "bar": "2026-12-28 00:00:00",
+    "benchmark_value": 10.116939,
+    "holding": "shares + short call, strike 658.50, 12 trading days left",
+    "value": 9.873812
    }
   },
   "etf_rotation": {
@@ -88,13 +88,13 @@
     "SPY": 0.0073107692488967755
    },
    "view": {
-    "bar": "2026-12-24 00:00:00",
-    "benchmark_value": 10.162147,
+    "bar": "2026-12-28 00:00:00",
+    "benchmark_value": 10.116939,
     "holding": {
-     "EFA": 0.4965,
-     "SPY": 0.5035
+     "EFA": 0.496,
+     "SPY": 0.504
     },
-    "value": 10.06832
+    "value": 10.014323
    }
   },
   "eth_breakout": {
@@ -109,12 +109,12 @@
     "ETH": 0.00685017673627234
    },
    "view": {
-    "bar": "2026-12-27 00:00:00",
-    "benchmark_value": 8.077831,
+    "bar": "2026-12-28 00:00:00",
+    "benchmark_value": 7.832856,
     "holding": {
      "ETH": 1.0
     },
-    "value": 10.101271
+    "value": 9.794931
    }
   },
   "futures_trend": {
@@ -131,14 +131,14 @@
     "GC": -0.0009478466063557125
    },
    "view": {
-    "bar": "2026-12-27 00:00:00",
-    "benchmark_value": 10.162147,
+    "bar": "2026-12-28 00:00:00",
+    "benchmark_value": 10.116939,
     "holding": {
-     "BZ": -0.33,
-     "ES": 0.3302,
-     "GC": -0.3294
+     "BZ": -0.3362,
+     "ES": 0.3323,
+     "GC": -0.3309
     },
-    "value": 9.743706
+    "value": 9.703822
    }
   },
   "spy_hold": {
@@ -153,12 +153,12 @@
     "SPY": 0.01463361591680586
    },
    "view": {
-    "bar": "2026-12-24 00:00:00",
-    "benchmark_value": 10.162147,
+    "bar": "2026-12-28 00:00:00",
+    "benchmark_value": 10.116939,
     "holding": {
      "SPY": 1.0
     },
-    "value": 10.147679
+    "value": 10.102535
    }
   },
   "spy_rsi2": {
@@ -171,8 +171,8 @@
    "start_bar": "2026-11-12 00:00:00",
    "units": {},
    "view": {
-    "bar": "2026-12-24 00:00:00",
-    "benchmark_value": 10.162147,
+    "bar": "2026-12-28 00:00:00",
+    "benchmark_value": 10.116939,
     "holding": {},
     "value": 10.404515
    }
@@ -191,14 +191,14 @@
     "WMT": 0.027382454133768615
    },
    "view": {
-    "bar": "2026-12-24 00:00:00",
-    "benchmark_value": 10.162147,
+    "bar": "2026-12-28 00:00:00",
+    "benchmark_value": 10.116939,
     "holding": {
-     "BRK": 0.3438,
-     "JNJ": 0.3245,
-     "WMT": 0.3317
+     "BRK": 0.344,
+     "JNJ": 0.3258,
+     "WMT": 0.3302
     },
-    "value": 9.64456
+    "value": 9.637574
    }
   }
  }
