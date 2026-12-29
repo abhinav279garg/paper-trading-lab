@@ -5,28 +5,18 @@
  "strategies": {
   "btc_intraday": {
    "benchmark_start": 63468.699,
-   "cash": 0.0,
-   "fills": 40,
+   "cash": 9.331754801347767,
+   "fills": 41,
    "last_target_bar": "2026-12-28 13:00:00",
    "order_seq": 45,
-   "pending": {
-    "instruction": {
-     "BTC": 0.0
-    },
-    "order_id": "btc_intraday-00045",
-    "recorded_at": "2026-12-28 16:19:44.756622"
-   },
+   "pending": null,
    "start_bar": "2026-11-13 02:00:00",
-   "units": {
-    "BTC": 0.0002055268398158594
-   },
+   "units": {},
    "view": {
-    "bar": "2026-12-28 15:00:00",
-    "benchmark_value": 7.162022,
-    "holding": {
-     "BTC": 1.0
-    },
-    "value": 9.342515
+    "bar": "2026-12-28 22:00:00",
+    "benchmark_value": 7.187444,
+    "holding": {},
+    "value": 9.331755
    }
   },
   "btc_trend": {
