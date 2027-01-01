@@ -13,8 +13,8 @@
    "start_bar": "2026-11-13 02:00:00",
    "units": {},
    "view": {
-    "bar": "2027-01-01 01:00:00",
-    "benchmark_value": 7.350954,
+    "bar": "2027-01-01 06:00:00",
+    "benchmark_value": 7.389219,
     "holding": {},
     "value": 9.331755
    }
@@ -30,7 +30,7 @@
    "units": {},
    "view": {
     "bar": "2026-12-31 00:00:00",
-    "benchmark_value": 7.381346,
+    "benchmark_value": 7.191524,
     "holding": {},
     "value": 7.015517
    }
@@ -110,11 +110,11 @@
    },
    "view": {
     "bar": "2026-12-31 00:00:00",
-    "benchmark_value": 8.470493,
+    "benchmark_value": 8.299306,
     "holding": {
      "ETH": 1.0
     },
-    "value": 10.592291
+    "value": 10.378223
    }
   },
   "futures_trend": {
@@ -134,11 +134,11 @@
     "bar": "2026-12-31 00:00:00",
     "benchmark_value": 10.003867,
     "holding": {
-     "BZ": -0.3482,
-     "ES": 0.3318,
-     "GC": -0.3349
+     "BZ": -0.3486,
+     "ES": 0.3324,
+     "GC": -0.3358
     },
-    "value": 9.584876
+    "value": 9.579446
    }
   },
   "spy_hold": {
