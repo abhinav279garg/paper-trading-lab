@@ -5,24 +5,22 @@
  "strategies": {
   "btc_intraday": {
    "benchmark_start": 63468.699,
-   "cash": 9.331754801347767,
-   "fills": 41,
+   "cash": 0.0,
+   "fills": 42,
    "last_target_bar": "2027-01-01 20:00:00",
    "order_seq": 46,
-   "pending": {
-    "instruction": {
+   "pending": null,
+   "start_bar": "2026-11-13 02:00:00",
+   "units": {
+    "BTC": 0.00020606674051439517
+   },
+   "view": {
+    "bar": "2027-01-02 01:00:00",
+    "benchmark_value": 7.053379,
+    "holding": {
      "BTC": 1.0
     },
-    "order_id": "btc_intraday-00046",
-    "recorded_at": "2027-01-01 22:08:32.455207"
-   },
-   "start_bar": "2026-11-13 02:00:00",
-   "units": {},
-   "view": {
-    "bar": "2027-01-01 21:00:00",
-    "benchmark_value": 7.155228,
-    "holding": {},
-    "value": 9.331755
+    "value": 9.224965
    }
   },
   "btc_trend": {
@@ -35,8 +33,8 @@
    "start_bar": "2026-11-12 00:00:00",
    "units": {},
    "view": {
-    "bar": "2026-12-31 00:00:00",
-    "benchmark_value": 7.191524,
+    "bar": "2027-01-01 00:00:00",
+    "benchmark_value": 7.201964,
     "holding": {},
     "value": 7.015517
    }
@@ -115,12 +113,12 @@
     "ETH": 0.00685017673627234
    },
    "view": {
-    "bar": "2026-12-31 00:00:00",
-    "benchmark_value": 8.299306,
+    "bar": "2027-01-01 00:00:00",
+    "benchmark_value": 8.311084,
     "holding": {
      "ETH": 1.0
     },
-    "value": 10.378223
+    "value": 10.392951
    }
   },
   "futures_trend": {
